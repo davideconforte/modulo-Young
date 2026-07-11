@@ -1,0 +1,144 @@
+\documentclass[a4paper,12pt]{article}
+
+% Pacchetti fondamentali
+\usepackage[utf8]{inputenc}   % Codifica caratteri
+\usepackage{babel}
+\babelprovide[import, main]{italian}    % Lingua italiana
+\usepackage{amsmath}           % Formule matematiche avanzate
+\usepackage{graphicx}          % Inserimento immagini
+\usepackage{geometry}          % Gestione margini
+\geometry{margin=2.5cm}
+\usepackage{booktabs}          % Tabelle professionali
+\usepackage{physics}
+\usepackage{float}
+\usepackage{caption}
+\usepackage{textcomp}
+\usepackage{amssymb}
+\usepackage{parskip}
+\usepackage{float}
+\usepackage{wrapfig}          % Sto pacchetto è una merda non usarlo
+
+\title{Misura del modulo di Young e Couloumb}
+\author{Eddi Bressan, Davide Conforte}
+\date{\today}
+
+\begin{document}
+
+\maketitle
+\tableofcontents
+\newpage
+\section{Cenni Teorici}
+\subsection{Deformazioni elastiche e modulo di Young}
+Si osserva sperimentalmente che per i corpi fino a un certo limite imposto da materiale, temperatura, tipo di deformazione:
+\begin{equation*}
+    \Delta L \propto F
+\end{equation*}
+questa è nota come legge di Hooke.
+Si osserva che inoltre k è proporzionale alla superficie a parità di lunghezza e inversamente proporzionale alla lunghezza a parità di superficie quindi otteniamo le seguenti:
+\begin{equation*}
+\begin{cases}
+    k(S,L) \propto S \\[1ex]
+    k(S,L) \propto \frac{1}{L}
+\end{cases}
+\end{equation*}
+allora è possibile esplicitare la costante così:
+\begin{equation*}
+    k = E\cdot \frac{S}{L}
+\end{equation*}
+La legge di Hooke quindi diventa:
+\begin{equation*}
+    F = E\cdot \frac{S}{L} \Delta L
+\end{equation*}
+Per rendere la trattazione indipendente dalla geometria specifica del campione risulta necessario introdurre due grandezze:
+\begin{itemize}
+    \item $\sigma$ (Stress o Sforzo): la forza per unità di superficie $\frac{F}{S}$
+    \item $\epsilon$ (Strain): l'allungamento rispetto alla lunghezza iniziale $\frac{\Delta L}{L}$
+\end{itemize}
+Riscritta in questi termini la legg assume la seguente forma:
+\begin{equation*}
+    \sigma = E \cdot \epsilon
+\end{equation*}
+Il parametro $E$ è detto modulo di Young ed è una proprietà intensiva del materiale che non dipende dalla sua geometria (l'unità di misura S.I. è il Pascal) ma è influenzato dalla temperatura.
+\subsection{Sollecitazioni di Taglio e Modulo di rigidità}
+
+\begin{noindent}
+\begin{minipage}{0.60\textwidth}
+Quando una forza viene applicata parallelamente a una delle superfici del corpo 
+(mentre la faccia opposta è vincolata), si genera una sollecitazione di 
+\textbf{taglio}. Il rapporto tra la forza tangenziale $F$ e l'area della 
+superficie $S$ sulla quale la forza agisce prende il nome di \textbf{sforzo di 
+taglio} ($\sigma$).
+
+Questo sforzo tende a provocare una deformazione per \textbf{scorrimento}, 
+quantificata dall'angolo di scorrimento $\phi$. Nei limiti di elasticità, la legge di Hooke assume la forma:
+\end{minipage}
+\hfill
+\begin{minipage}{0.35\textwidth}
+    \centering
+    \includegraphics[width=\textwidth]{../Immagini/Sforzo_taglio.png}
+    \captionof{figure}{Notare l'approx. $\tan (\phi) = \phi$}
+    \label{fig:taglio}
+\end{minipage}
+\end{noindent}
+
+\begin{equation*}
+    \sigma = G \cdot \frac{\Delta L}{L} = G \cdot \phi
+\end{equation*}
+Il modulo di rigidità è legato al modulo di Young dalla seguente:
+\begin{equation*}
+    G = \frac{E}{2(1+v)}
+\end{equation*}
+$v$ è il coefficiente di Poisson che lega trazione e compressione in direzione trasversa:
+\begin{equation*}
+    \frac{\Delta r}{r} = -v\frac{\Delta L}{L}
+\end{equation*}
+\subsection{Torsione e Modulo di Couloumb}
+
+\begin{noindent}
+\begin{minipage}{0.60\textwidth}
+Se per esempio si considera un cilindro la Torsione viene applicata quando si applica un momento torcente alla base (inferiore in figura) e si fissa l'altra.
+Nei limiti di elasticità di osserva una proporzionalità tra Momento applicato e angolo di rotazione:
+\begin{equation*}
+    M = k\theta
+\end{equation*}
+La torsione si apprezza solo se $R<<L$ quindi per oggetti filiformi.
+
+Immaginiamo ora di "srotolare" il nostro cilindro in un parallelepipedo di altezza: $L$ base: $2\pi r$ e spessore: $dr$.
+
+Allora per effetto della torsione la base inferiore scorrerà di $r\theta$ rispetto all'altra.
+Allora lo sforzo applicato sarà:
+\begin{equation*}
+    \sigma = \frac{dF}{2\pi r dr}
+\end{equation*}
+Inoltre ricordando la precedente relazione per il Modulo di rigidità G:
+\begin{equation*}
+    \sigma = G \frac{\Delta L}{L} = G\phi
+\end{equation*}
+\end{minipage}
+\hfill
+\begin{minipage}{0.35\textwidth}
+    \centering
+    \includegraphics[height=6cm,keepaspectratio]{../Immagini/Torsione.png}
+    \captionof{figure}{Schema della sollecitazione per torsione.} % <--- Consigliato per far funzionare il \ref
+    \label{fig:torsione}
+\end{minipage}
+\end{noindent}
+
+E che $\Delta L = r\theta$ otteniamo la seguente catena di uguaglianze:
+\begin{equation*}
+    G = \frac{\sigma}{\phi} = \frac{L dF}{2\pi rdr \Delta L} = \frac{L dF}{2\pi r^2\theta dr} \Rightarrow dF = G \frac{2\pi \theta}{L}r^2dr
+\end{equation*}
+Il momento associato alla seguente forza sarà:
+\begin{equation*}
+    dM = rdF = G \frac{2\pi \theta}{L}r^3dr
+\end{equation*}
+L'ultimo passo è quindi integrare su tutto il raggio $R$:
+
+
+
+
+
+
+
+
+\end{document}
