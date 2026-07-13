@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.29 (TeX Live 2026/Arch Linux) (preloaded format=pdflatex 2026.7.6)  11 JUL 2026 12:49
+This is pdfTeX, Version 3.141592653-2.6-1.40.29 (TeX Live 2026/Arch Linux) (preloaded format=pdflatex 2026.7.6)  13 JUL 2026 18:11
 entering extended mode
  restricted \write18 enabled.
  file:line:error style messages enabled.
@@ -353,25 +353,41 @@ Underfull \hbox (badness 10000) in paragraph at lines 122--122
 []\OT1/cmr/m/n/12 Figura 2: |Schema della
  []
 
-[3 <../Immagini/Torsione.png>] (./main.aux)
+[3 <../Immagini/Torsione.png>]
+<../Immagini/Leva_ottica.png, id=26, 459.7175pt x 671.50874pt>
+File: ../Immagini/Leva_ottica.png Graphic file (type png)
+<use ../Immagini/Leva_ottica.png>
+Package pdftex.def Info: ../Immagini/Leva_ottica.png  used on input line 155.
+(pdftex.def)             Requested size: 116.87216pt x 170.71652pt.
+ [4 <../Immagini/Leva_ottica.png>]
+Overfull \hbox (8.5108pt too wide) in paragraph at lines 194--195
+\OT1/cmr/m/n/12 La componente $\OML/cmm/m/it/12 A$ \OT1/cmr/m/n/12 raggruppa i parametri strumentali e geometrici dell'apparato sperimentale
+ []
+
+
+Overfull \hbox (0.32477pt too wide) in paragraph at lines 194--195
+\OT1/cmr/m/n/12 porzione ^^Re determinato unicamente dalle sensibilit^^Ra degli strumenti di misura ed ^^Re calcolato
+ []
+
+[5] [6] (./main.aux)
  ***********
 LaTeX2e <2025-11-01>
 L3 programming layer <2026-01-19>
  ***********
  ) 
 Here is how much of TeX's memory you used:
- 7284 strings out of 468995
- 116323 string characters out of 5460436
- 543871 words of memory out of 5000000
- 36008 multiletter control sequences out of 15000+600000
+ 7297 strings out of 468995
+ 116661 string characters out of 5460436
+ 545923 words of memory out of 5000000
+ 36021 multiletter control sequences out of 15000+600000
  636821 words of font info for 75 fonts, out of 8000000 for 9000
  264 hyphenation exceptions out of 8191
  73i,7n,77p,609b,450s stack positions out of 10000i,1000n,20000p,200000b,200000s
-</usr/share/texmf-dist/fonts/type1/public/amsfonts/cm/cmbx12.pfb></usr/share/texmf-dist/fonts/type1/public/amsfonts/cm/cmex10.pfb></usr/share/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi12.pfb></usr/share/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi8.pfb></usr/share/texmf-dist/fonts/type1/public/amsfonts/cm/cmr12.pfb></usr/share/texmf-dist/fonts/type1/public/amsfonts/cm/cmr17.pfb></usr/share/texmf-dist/fonts/type1/public/amsfonts/cm/cmr8.pfb></usr/share/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy10.pfb></usr/share/texmf-dist/fonts/type1/public/cm-super/sfrm1200.pfb>
-Output written on main.pdf (3 pages, 224897 bytes).
+</usr/share/texmf-dist/fonts/type1/public/amsfonts/cm/cmbx12.pfb></usr/share/texmf-dist/fonts/type1/public/amsfonts/cm/cmex10.pfb></usr/share/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi12.pfb></usr/share/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi6.pfb></usr/share/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi8.pfb></usr/share/texmf-dist/fonts/type1/public/amsfonts/cm/cmr12.pfb></usr/share/texmf-dist/fonts/type1/public/amsfonts/cm/cmr17.pfb></usr/share/texmf-dist/fonts/type1/public/amsfonts/cm/cmr6.pfb></usr/share/texmf-dist/fonts/type1/public/amsfonts/cm/cmr8.pfb></usr/share/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy10.pfb></usr/share/texmf-dist/fonts/type1/public/cm-super/sfrm1200.pfb>
+Output written on main.pdf (6 pages, 402757 bytes).
 PDF statistics:
- 65 PDF objects out of 1000 (max. 8388607)
- 37 compressed objects within 1 object stream
+ 86 PDF objects out of 1000 (max. 8388607)
+ 49 compressed objects within 1 object stream
  0 named destinations out of 1000 (max. 500000)
- 11 words of extra memory for PDF output out of 10000 (max. 10000000)
+ 16 words of extra memory for PDF output out of 10000 (max. 10000000)
 

@@ -133,6 +133,108 @@ Il momento associato alla seguente forza sarà:
     dM = rdF = G \frac{2\pi \theta}{L}r^3dr
 \end{equation*}
 L'ultimo passo è quindi integrare su tutto il raggio $R$:
+\begin{equation*}
+    M = G\frac{2\pi \theta}{L}\int_{0}^{R}r^3dr = G\frac{2\pi \theta R^4}{4L} = \frac{\pi G}{2}\frac{R^4}{L}\theta
+\end{equation*}
+Definiamo quindi il modulo di Couloumb come $\mu = \frac{\pi G}{2}$ e il momento diventa quindi:
+\begin{equation*}
+    M = \mu \frac{R^4}{L}\theta
+\end{equation*}
+\newpage
+\section{Misura del modulo di Young}
+\subsection{Il setup sperimentale}
+\begin{minipage}{0.60\textwidth}
+Per la misura del modulo di Young è stata utilizzata una leva ottica rappresentata in figura.
+
+La sorgente luminosa è stata puntata verso uno specchio racchiuso a distanza $d$ in un cilidro in grado di ruotare intorno al proprio asse.
+Il filo oggetto delle misure è vincolato sul suo estremo superiore e avvolto intorno al cilindro, all'estremo inferiore viene applicata una forza di trazione ($M g$) che provocherà un allungamento.
+
+\end{minipage}
+\begin{minipage}{0.35\textwidth}
+    \centering
+    \includegraphics[height=6cm,keepaspectratio]{../Immagini/Leva_ottica.png}
+    \captionof{figure}{Setup sperimentale} % <--- Consigliato per far funzionare il \ref
+    \label{fig:Leva}
+\end{minipage}
+\subsection{Misure preliminari e metodo di calcolo}
+Sono inanzitutto necessarie le seguenti misure:
+\begin{itemize}
+    \item Diametro del filo ($D_f$):
+    \item Raggio del cilindro ($R_c$):
+    \item Distanza vincolo-cilindro ($L$):
+    \item Distanza specchio-scala graduata ($d$):
+\end{itemize}
+Per quanto riguarda il calcolo del modulo ricordiamo dalla teoria $\sigma = E \cdot \epsilon$ e facciamo riferimento al nostro sistema:
+\begin{equation*}
+    \frac{F}{S_f} = E \frac{\Delta L}{L}
+\end{equation*}
+Considerando la nostra geometria risulta:
+\begin{equation*}
+\begin{cases}
+    \Delta L = R_c \alpha = R_c\cdot \frac{1}{2}\arctan\frac{h}{d} \\[1ex]
+    F = Mg\\[1ex]
+    S_f = \pi(D_f/2)^2
+\end{cases}
+\end{equation*}
+Per angoli piccoli si trova quindi la seguente espressione del modulo di Young:
+\begin{equation*}
+    E = \frac{8gLd}{\pi R_c D_f^2}\cdot\frac{M}{h}
+\end{equation*}
+\subsection{Valutazione dell'errore di misura}
+
+Il calcolo del modulo di Young $E$ viene effettuato eseguendo una serie di misure con diverse masse $M_i$, alle quali corrispondono differenti allungamenti $h_i$. La relazione fondamentale può essere espressa come:
+\begin{equation*}
+    E_i = \frac{8gLd}{\pi R_c D_f^2} \cdot \frac{M_i}{h_i}
+    \label{eq:young_errori}
+\end{equation*}
+
+Al fine di ottimizzare il calcolo della propagazione delle incertezze, la formula viene scissa in due componenti moltiplicative distinte, denominate rispettivamente parte $A$ (costante e geometrica) e parte $B$ (variabile e statistica), tali per cui $E = A \cdot B$.
+
+\subsubsection*{Analisi della componente geometrica (Parte A)}
+La componente $A$ raggruppa i parametri strumentali e geometrici dell'apparato sperimentale che rimangonoo costanti durante l'intera sessione di misura. L'errore associato a questa porzione è determinato unicamente dalle sensibilità degli strumenti di misura ed è calcolato tramite la propagazione degli errori massimi relativi:
+
+\begin{equation*}
+\begin{aligned}
+    A &= \frac{8gLd}{\pi R_c D_f^2} \\[1.5ex]
+    \frac{\Delta A}{A} &= \frac{\Delta g}{g} + \frac{\Delta L}{L} + \frac{\Delta d}{d} + \frac{\Delta R_c}{R_c} + 2\frac{\Delta D_f}{D_f}
+\end{aligned}
+\end{equation*}
+
+\subsubsection*{Analisi statistica della componente variabile (Parte B)}
+La componente $B_i = \frac{M_i}{h_i}$ varia per ogni singola determinazione sperimentale. Per ciascuna coppia di dati si valuta inizialmente l'errore massimo relativo di sensibilità strumentale:
+\begin{equation*}
+    \frac{\Delta B_i}{B_i} = \frac{\Delta M_i}{M_i} + \frac{\Delta h_i}{h_i}
+\end{equation*}
+
+Assumendo che tali incertezze massime derivino da distribuzioni di tipo rettangolare (legate alla risoluzione nominale degli strumenti), esse vengono convertite in deviazioni standard equivalenti dividendo per il fattore di forma $\sqrt{3}$:
+\begin{equation*}
+    \sigma_{B_i} = \frac{\Delta B_i}{\sqrt{3}}
+\end{equation*}
+
+Poiché si dispone di $n$ determinazioni indipendenti di $B_i$, ciascuna caratterizzata da una specifica incertezza $\sigma_{B_i}$, il valore ottimale di $B$ viene stimato mediante una media pesata, dove i pesi risultano inversamente proporzionali alle varianze:
+\begin{equation*}
+    B = \frac{\sum_{i=1}^{n} \frac{B_i}{\sigma_{B_i}^2}}{\sum_{i=1}^{n} \frac{1}{\sigma_{B_i}^2}}
+\end{equation*}
+
+La varianza associata alla stima della media pesata $B$ è definita come:
+\begin{equation*}
+    \sigma_B^2 = \frac{1}{\sum_{i=1}^{n} \frac{1}{\sigma_{B_i}^2}}
+\end{equation*}
+
+\subsubsection*{Incertezza totale sul Modulo di Young}
+Visto che la misura è dominata dagli errori sulla parte $A$, dobbiamo unire l'errore massimo di $A$ con l'errore della parte $B$. 
+
+Per farlo, passiamo dalle deviazioni standard agli errori massimi sulla parte $B$ usando la relazione:
+\begin{equation*}
+    \Delta B = 3 \cdot \sigma_B
+\end{equation*}
+
+Quindi, alla fine il modulo di Young è dato da $E = A \cdot B$ e l'errore totale sul modulo di Young si calcola sommando gli errori relativi:
+\begin{equation*}
+    \Delta E = E \cdot \left( \frac{\Delta A}{A} + \frac{\Delta B}{B} \right)
+\end{equation*}
+
+
 
 
 
