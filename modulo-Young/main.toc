@@ -7,3 +7,7 @@
 \contentsline {subsection}{\numberline {2.1}Il setup sperimentale}{4}{}%
 \contentsline {subsection}{\numberline {2.2}Misure preliminari e metodo di calcolo}{4}{}%
 \contentsline {subsection}{\numberline {2.3}Valutazione dell'errore di misura}{4}{}%
+\contentsline {subsection}{\numberline {2.4}Dati sperimentali e misure di allungamento}{6}{}%
+\contentsline {subsection}{\numberline {2.5}Analisi dati}{6}{}%
+\contentsline {subsection}{\numberline {2.6}Analisi grafica dei risultati}{8}{}%
+\contentsline {section}{\numberline {3}Misura del modulo di Couloumb}{9}{}%
