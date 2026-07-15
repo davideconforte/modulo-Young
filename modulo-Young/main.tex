@@ -18,7 +18,7 @@
 \usepackage{float}
 \usepackage{wrapfig}          % Sto pacchetto è una merda non usarlo
 
-\title{Misura del modulo di Young e Couloumb}
+\title{Misura del modulo di Young e Coulomb}
 \author{Davide Conforte}
 \date{\today}
 
@@ -54,7 +54,7 @@ Per rendere la trattazione indipendente dalla geometria specifica del campione r
     \item $\sigma$ (Stress o Sforzo): la forza per unità di superficie $\frac{F}{S}$
     \item $\epsilon$ (Strain): l'allungamento rispetto alla lunghezza iniziale $\frac{\Delta L}{L}$
 \end{itemize}
-Riscritta in questi termini la legg assume la seguente forma:
+Riscritta in questi termini la legge assume la seguente forma:
 \begin{equation*}
     \sigma = E \cdot \epsilon
 \end{equation*}
@@ -90,9 +90,9 @@ Il modulo di rigidità è legato al modulo di Young dalla seguente:
 \end{equation*}
 $v$ è il coefficiente di Poisson che lega trazione e compressione in direzione trasversa:
 \begin{equation*}
-    \frac{\Delta r}{r} = -v\frac{\Delta L}{L}
+    \frac{\Delta r}{r} = -\nu\frac{\Delta L}{L}
 \end{equation*}
-\subsection{Torsione e Modulo di Couloumb}
+\subsection{Torsione e Modulo di Coulomb}
 
 \begin{noindent}
 \begin{minipage}{0.60\textwidth}
@@ -136,7 +136,7 @@ L'ultimo passo è quindi integrare su tutto il raggio $R$:
 \begin{equation*}
     M = G\frac{2\pi \theta}{L}\int_{0}^{R}r^3dr = G\frac{2\pi \theta R^4}{4L} = \frac{\pi G}{2}\frac{R^4}{L}\theta
 \end{equation*}
-Definiamo quindi il modulo di Couloumb come $\mu = \frac{\pi G}{2}$ e il momento diventa quindi:
+Definiamo quindi il modulo di Coulomb come $\mu = \frac{\pi G}{2}$ e il momento diventa quindi:
 \begin{equation*}
     M = \mu \frac{R^4}{L}\theta
 \end{equation*}
@@ -146,7 +146,7 @@ Definiamo quindi il modulo di Couloumb come $\mu = \frac{\pi G}{2}$ e il momento
 \begin{minipage}{0.60\textwidth}
 Per la misura del modulo di Young è stata utilizzata una leva ottica rappresentata in figura.
 
-La sorgente luminosa è stata puntata verso uno specchio racchiuso a distanza $d$ in un cilidro in grado di ruotare intorno al proprio asse.
+La sorgente luminosa è stata puntata verso uno specchio racchiuso a distanza $d$ in un cilindro in grado di ruotare intorno al proprio asse.
 Il filo oggetto delle misure è vincolato sul suo estremo superiore e avvolto intorno al cilindro, all'estremo inferiore viene applicata una forza di trazione ($M g$) che provocherà un allungamento.
 
 \end{minipage}
@@ -157,7 +157,7 @@ Il filo oggetto delle misure è vincolato sul suo estremo superiore e avvolto in
     \label{fig:Leva}
 \end{minipage}
 \subsection{Misure preliminari e metodo di calcolo}
-Sono inanzitutto necessarie le seguenti misure:
+Sono innanzitutto necessarie le seguenti misure:
 \begin{itemize}
     \item Diametro del filo ($D_f$): 0.201 mm
     \item Raggio del cilindro ($R_c$): 12.5 mm
@@ -191,7 +191,7 @@ Il calcolo del modulo di Young $E$ viene effettuato eseguendo una serie di misur
 Al fine di ottimizzare il calcolo della propagazione delle incertezze, la formula viene scissa in due componenti moltiplicative distinte, denominate rispettivamente parte $A$ (costante e geometrica) e parte $B$ (variabile e statistica), tali per cui $E = A \cdot B$.
 
 \subsubsection*{Analisi della componente geometrica (Parte A)}
-La componente $A$ raggruppa i parametri strumentali e geometrici dell'apparato sperimentale che rimangonoo costanti durante l'intera sessione di misura. L'errore associato a questa porzione è determinato unicamente dalle sensibilità degli strumenti di misura ed è calcolato tramite la propagazione degli errori massimi relativi:
+La componente $A$ raggruppa i parametri strumentali e geometrici dell'apparato sperimentale che rimangono costanti durante l'intera sessione di misura. L'errore associato a questa porzione è determinato unicamente dalle sensibilità degli strumenti di misura ed è calcolato tramite la propagazione degli errori massimi relativi:
 
 \begin{equation*}
 \begin{aligned}
@@ -352,7 +352,7 @@ Poiché la teoria prevede che il rapporto tra massa e deformazione sia costante 
     \label{fig:grafico_statistico_B}
 \end{figure}
 %%DIOCANEPORCOAVEVO SBAGLIATO TUTTO CI HO MESSO TUTTA UNA SERA%%
-\section{Misura del modulo di Couloumb}
+\section{Misura del modulo di Coulomb}
 
 
 
