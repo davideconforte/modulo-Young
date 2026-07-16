@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.25 (TeX Live 2023/Debian) (preloaded format=pdflatex 2026.2.25)  15 JUL 2026 15:33
+This is pdfTeX, Version 3.141592653-2.6-1.40.25 (TeX Live 2023/Debian) (preloaded format=pdflatex 2026.2.25)  16 JUL 2026 15:50
 entering extended mode
  restricted \write18 enabled.
  file:line:error style messages enabled.
@@ -180,6 +180,13 @@ Package: float 2001/11/08 v1.3d Float enhancements (AL)
 \float@box=\box54
 \@float@everytoks=\toks27
 \@floatcapt=\box55
+) (/usr/share/texlive/texmf-dist/tex/latex/tools/bm.sty
+Package: bm 2023/07/08 v1.2f Bold Symbol Support (DPC/FMi)
+\symboldoperators=\mathgroup4
+\symboldletters=\mathgroup5
+\symboldsymbols=\mathgroup6
+Package bm Info: No bold for \OMX/cmex/m/n, using \pmb.
+LaTeX Font Info:    Redeclaring math alphabet \mathbf on input line 149.
 ) (/usr/share/texlive/texmf-dist/tex/latex/caption/caption.sty
 Package: caption 2023/08/05 v3.6o Customizing captions (AR)
  (/usr/share/texlive/texmf-dist/tex/latex/caption/caption3.sty
@@ -203,8 +210,8 @@ Package: textcomp 2020/02/02 v2.0n Standard LaTeX package
 Package: amssymb 2013/01/14 v3.01 AMS font symbols
  (/usr/share/texlive/texmf-dist/tex/latex/amsfonts/amsfonts.sty
 Package: amsfonts 2013/01/14 v3.01 Basic AMSFonts support
-\symAMSa=\mathgroup4
-\symAMSb=\mathgroup5
+\symAMSa=\mathgroup7
+\symAMSb=\mathgroup8
 LaTeX Font Info:    Redeclaring math symbol \hbar on input line 98.
 LaTeX Font Info:    Overwriting math alphabet `\mathfrak' in version `bold'
 (Font)                  U/euf/m/n --> U/euf/b/n on input line 106.
@@ -229,20 +236,20 @@ Package: wrapfig 2003/01/31  v 3.6
 ) (./main.aux)
 \openout1 = `main.aux'.
 
-LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 25.
-LaTeX Font Info:    ... okay on input line 25.
-LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 25.
-LaTeX Font Info:    ... okay on input line 25.
-LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 25.
-LaTeX Font Info:    ... okay on input line 25.
-LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 25.
-LaTeX Font Info:    ... okay on input line 25.
-LaTeX Font Info:    Checking defaults for TS1/cmr/m/n on input line 25.
-LaTeX Font Info:    ... okay on input line 25.
-LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 25.
-LaTeX Font Info:    ... okay on input line 25.
-LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 25.
-LaTeX Font Info:    ... okay on input line 25.
+LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 26.
+LaTeX Font Info:    ... okay on input line 26.
+LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 26.
+LaTeX Font Info:    ... okay on input line 26.
+LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 26.
+LaTeX Font Info:    ... okay on input line 26.
+LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 26.
+LaTeX Font Info:    ... okay on input line 26.
+LaTeX Font Info:    Checking defaults for TS1/cmr/m/n on input line 26.
+LaTeX Font Info:    ... okay on input line 26.
+LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 26.
+LaTeX Font Info:    ... okay on input line 26.
+LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 26.
+LaTeX Font Info:    ... okay on input line 26.
  (/usr/share/texlive/texmf-dist/tex/context/base/mkii/supp-pdf.mkii
 [Loading MPS to PDF converter (version 2006.09.02).]
 \scratchcounter=\count288
@@ -299,27 +306,28 @@ File: epstopdf-sys.cfg 2010/07/13 v1.3 Configuration of (r)epstopdf for TeX Live
 Package caption Info: Begin \AtBeginDocument code.
 Package caption Info: wrapfig package is loaded.
 Package caption Info: End \AtBeginDocument code.
-LaTeX Font Info:    Trying to load font information for U+msa on input line 27.
+LaTeX Font Info:    Trying to load font information for U+msa on input line 28.
 (/usr/share/texlive/texmf-dist/tex/latex/amsfonts/umsa.fd
 File: umsa.fd 2013/01/14 v3.01 AMS symbols A
 )
-LaTeX Font Info:    Trying to load font information for U+msb on input line 27.
+LaTeX Font Info:    Trying to load font information for U+msb on input line 28.
  (/usr/share/texlive/texmf-dist/tex/latex/amsfonts/umsb.fd
 File: umsb.fd 2013/01/14 v3.01 AMS symbols B
-) (./main.toc)
+)
+No file main.toc.
 \tf@toc=\write3
 \openout3 = `main.toc'.
 
- [1
+[1
 
 {/var/lib/texmf/fonts/map/pdftex/updmap/pdftex.map}]
 <../Immagini/Sforzo_taglio.png, id=9, 544.0325pt x 178.6675pt>
 File: ../Immagini/Sforzo_taglio.png Graphic file (type png)
 <use ../Immagini/Sforzo_taglio.png>
-Package pdftex.def Info: ../Immagini/Sforzo_taglio.png  used on input line 78.
+Package pdftex.def Info: ../Immagini/Sforzo_taglio.png  used on input line 79.
 (pdftex.def)             Requested size: 159.33821pt x 52.33023pt.
 
-Underfull \hbox (badness 2662) in paragraph at lines 79--79
+Underfull \hbox (badness 2662) in paragraph at lines 80--80
 []\OT1/cmr/m/n/12 Figura 1: |No-ta-re l'ap-prox.
  []
 
@@ -327,45 +335,73 @@ Underfull \hbox (badness 2662) in paragraph at lines 79--79
 <../Immagini/Torsione.png, id=21, 189.70876pt x 398.48875pt>
 File: ../Immagini/Torsione.png Graphic file (type png)
 <use ../Immagini/Torsione.png>
-Package pdftex.def Info: ../Immagini/Torsione.png  used on input line 121.
+Package pdftex.def Info: ../Immagini/Torsione.png  used on input line 122.
 (pdftex.def)             Requested size: 81.27211pt x 170.71652pt.
  [3 <../Immagini/Torsione.png>]
 <../Immagini/Leva_ottica.png, id=26, 459.7175pt x 671.50874pt>
 File: ../Immagini/Leva_ottica.png Graphic file (type png)
 <use ../Immagini/Leva_ottica.png>
-Package pdftex.def Info: ../Immagini/Leva_ottica.png  used on input line 155.
+Package pdftex.def Info: ../Immagini/Leva_ottica.png  used on input line 156.
 (pdftex.def)             Requested size: 116.87216pt x 170.71652pt.
- [4 <../Immagini/Leva_ottica.png>] [5] [6] [7]
+ [4 <../Immagini/Leva_ottica.png>] [5]
+
+LaTeX Warning: Reference `tab:misure_allungamento' on page 6 undefined on input line 242.
+
+[6]
+
+LaTeX Warning: Reference `tab:sintesi_statistica_B' on page 7 undefined on input line 281.
+
+[7]
+
+LaTeX Warning: Reference `fig:grafico_hooke' on page 8 undefined on input line 334.
+
 <../Grafici/Hooke.png, id=44, 455.45157pt x 255.95625pt>
 File: ../Grafici/Hooke.png Graphic file (type png)
 <use ../Grafici/Hooke.png>
-Package pdftex.def Info: ../Grafici/Hooke.png  used on input line 337.
+Package pdftex.def Info: ../Grafici/Hooke.png  used on input line 338.
 (pdftex.def)             Requested size: 386.96027pt x 217.4701pt.
- [8 <../Grafici/Hooke.png>]
+[8 <../Grafici/Hooke.png>]
+
+LaTeX Warning: Reference `fig:grafico_statistico_B' on page 9 undefined on input line 345.
+
 <../Grafici/Compatibilità.png, id=49, 455.45157pt x 255.95625pt>
 File: ../Grafici/Compatibilità.png Graphic file (type png)
 <use ../Grafici/Compatibilità.png>
-Package pdftex.def Info: ../Grafici/Compatibilità.png  used on input line 350.
+Package pdftex.def Info: ../Grafici/Compatibilità.png  used on input line 351.
 (pdftex.def)             Requested size: 386.96027pt x 217.4701pt.
- [9 <../Grafici/Compatibilità.png>] (./main.aux)
- ***********
-LaTeX2e <2023-11-01> patch level 1
-L3 programming layer <2024-01-22>
- ***********
- ) 
-Here is how much of TeX's memory you used:
- 7331 strings out of 474222
- 117564 string characters out of 5748733
- 1935975 words of memory out of 5000000
- 29504 multiletter control sequences out of 15000+600000
- 567169 words of font info for 71 fonts, out of 8000000 for 9000
- 1141 hyphenation exceptions out of 8191
- 79i,12n,93p,688b,449s stack positions out of 10000i,1000n,20000p,200000b,200000s
-</usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmbx12.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmex10.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi12.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi6.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi8.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmr12.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmr17.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmr6.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmr8.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy10.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy8.pfb></usr/share/texmf/fonts/type1/public/cm-super/sfrm1200.pfb>
-Output written on main.pdf (9 pages, 444878 bytes).
-PDF statistics:
- 106 PDF objects out of 1000 (max. 8388607)
- 60 compressed objects within 1 object stream
- 0 named destinations out of 1000 (max. 500000)
- 26 words of extra memory for PDF output out of 10000 (max. 10000000)
+<../Immagini/setup-coulomb.png, id=50, 1927.2pt x 2230.3325pt>
+File: ../Immagini/setup-coulomb.png Graphic file (type png)
+<use ../Immagini/setup-coulomb.png>
+Package pdftex.def Info: ../Immagini/setup-coulomb.png  used on input line 376.
+(pdftex.def)             Requested size: 147.50383pt x 170.71652pt.
+[9 <../Grafici/Compatibilità.png> <../Immagini/setup-coulomb.png>] [10]
+/home/eddi/Desktop/Lab-Meccanica/modulo-Young/modulo-Young/main.tex:523: You can't use `\hrule' here except with leaders.
+\caption@hrule ->\hrule 
+                        \@height \z@ 
+l.523 }
+       
+To put a horizontal rule in an hbox or an alignment,
+you should use \leaders or \hrulefill (see The TeXbook).
 
+/home/eddi/Desktop/Lab-Meccanica/modulo-Young/modulo-Young/main.tex:523: Missing number, treated as zero.
+<to be read again> 
+                   \vskip 
+l.523 }
+       
+A number should have been here; I inserted `0'.
+(If you can't figure out why I needed to see a number,
+look up `weird error' in the index to The TeXbook.)
+
+/home/eddi/Desktop/Lab-Meccanica/modulo-Young/modulo-Young/main.tex:523: Illegal unit of measure (pt inserted).
+<to be read again> 
+                   \vskip 
+l.523 }
+       
+Dimensions can be in units of em, ex, in, pt, pc,
+cm, mm, dd, cc, nd, nc, bp, or sp; but yours is a new one!
+I'll assume that you meant to say pt, for printer's points.
+To recover gracefully from this error, it's best to
+delete the erroneous units; e.g., type `2' to delete
+two letters. (See Chapter 27 of The TeXbook.)
+
+/home/eddi/Desktop/Lab-Meccanica/modulo-Young/modulo-Young/main.tex:523: Missing \endgroup inse

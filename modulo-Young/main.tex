@@ -11,6 +11,7 @@
 \usepackage{booktabs}          % Tabelle professionali
 \usepackage{physics}
 \usepackage{float}
+\usepackage{bm}
 \usepackage{caption}
 \usepackage{textcomp}
 \usepackage{amssymb}
@@ -142,7 +143,7 @@ Definiamo quindi il modulo di Coulomb come $\mu = \frac{\pi G}{2}$ e il momento 
 \end{equation*}
 \newpage
 \section{Misura del modulo di Young}
-\subsection{Il setup sperimentale}
+\subsection{Setup sperimentale}
 \begin{minipage}{0.60\textwidth}
 Per la misura del modulo di Young è stata utilizzata una leva ottica rappresentata in figura.
 
@@ -351,16 +352,178 @@ Poiché la teoria prevede che il rapporto tra massa e deformazione sia costante 
     \caption{Andamento della componente $B_i$ in funzione della massa totale. Si noti il drastico restringimento delle barre d'errore all'aumentare del carico applicato.}
     \label{fig:grafico_statistico_B}
 \end{figure}
-%%DIOCANEPORCOAVEVO SBAGLIATO TUTTO CI HO MESSO TUTTA UNA SERA%%
 \section{Misura del modulo di Coulomb}
 
+\subsection{Setup Sperimentale}
 
+\begin{minipage}{0.58\textwidth}
+Per la misurazione del modulo di Coulomb dell'acciaio usiamo il pendolo di torsione, come illustrato in figura.
 
+Non conosciamo il momento d'inerzia $I_0$ del sistema del piattello, mentre sappiamo calcolare quello della corona circolare che può essere montata per oscillare sullo stesso asse del piattello (l'asse del filo).
+Quindi procediamo con la misurazione del periodo di oscillazione del piattello scarico e del piattello caricato con la corona circolare, che varranno:
+\begin{equation*}
+    T_{0,i}^2 = 4 \pi^2 \frac{LI_0}{\mu R^4} \quad \text{e} \quad T_i^2 = 4 \pi^2 \frac{L(I_0 + I_i)}{\mu R^4}
+\end{equation*}
+e quindi:
+\begin{equation*}
+    T_i^2 - T_{0,i}^2 = 4 \pi^2 \frac{LI_i}{\mu R^4}
+\end{equation*}
 
+\end{minipage}
+\hfill
+\begin{minipage}{0.35\textwidth}
+    \centering
+    \includegraphics[height=6cm,keepaspectratio]{../Immagini/setup-coulomb.png}
+    \captionof{figure}{Setup sperimentale}
+    \label{fig:Setup Coulomb}
+\end{minipage}
+\newpage 
+Il modulo di Coulomb vale quindi:
+\begin{equation*}
+    \mu = 4 \pi^2 \frac{L}{R^4} \cdot \frac{I_i}{T_i^2 - T_{0,i}^2}
+\end{equation*}
+ed esplicitando il momento d'inerzia:
+\begin{equation*}
+    \mu = 2 \pi^2 \frac{L}{(D_f / 2)^4} \cdot \frac{((D_e / 2)^2 + (D_i / 2)^2)_i \cdot M_i}{T_i^2 - T_{0,i}^2}
+\end{equation*}
+dove:
+\begin{itemize}
+    \item P è il piattello con momento d'inerzia incognito pari a $I_0$;
+    \item $L$ è la lunghezza del filo;
+    \item $D_f$ è il diametro del filo d'acciaio;
+    \item $D_e$ e $D_i$ sono rispettivamente il diametro esterno e interno della corona circolare;
+    \item $M_i$ è la massa della corona circolare;
+    \item $T_{0,i}$ e $T_i$ sono i periodi d'oscillazione; 
+    \item $\mu$ è il modulo di Coulomb (espresso in $\text{Pa}$).
+\end{itemize}
 
+Per praticità dividiamo i fattori del modulo di Coulomb in due termini variabili A e B:
+\begin{equation*}
+    A = \frac{L}{(D_f / 2)^4} \quad \text{e} \quad B = \frac{((D_e / 2)^2 + (D_i / 2)^2)_i \cdot M_i}{T_i^2 - T_{0,i}^2}
+\end{equation*}
 
+\subsection{Misure preliminari}
+Sono necessarie le seguenti misure:
 
+\begin{table}[htbp]
+\centering
+\label{tab:dati_geometrici_corpi}
+\smallskip
+\resizebox{\textwidth}{!}{% % <--- Ridimensiona la tabella alla larghezza del testo
+\begin{tabular}{lccc}
+\toprule
+\textbf{Componente} & \textbf{Massa $M$ (kg)} & \textbf{Diametro Interno $D_i$ (m)} & \textbf{Diametro Esterno $D_e$ (m)} \\
+\midrule
+Corpo 1 & $0.2713$ & $0.02002$ & $0.06986$ \\
+Corpo 2 & $0.2042$ & $0.02006$ & $0.05989$ \\
+Corpo 3 & $0.2908$ & $0.02026$ & $0.04908$ \\
+Corpo 4 & $0.1990$ & $0.02005$ & $0.03991$ \\
+\midrule
+\textbf{Caratteristica del Filo} & \multicolumn{3}{c}{\textbf{Valore misurato (m)}} \\
+\midrule
+Diametro del filo $D_f$ & \multicolumn{3}{c}{$0.000491$} \\
+Lunghezza $L_1$ (Riferimento) & \multicolumn{3}{c}{$0.805$} \\
+Lunghezza $L_2$ & \multicolumn{3}{c}{$0.631$} \\
+Lunghezza $L_3$ & \multicolumn{3}{c}{$0.971$} \\
+\bottomrule
+\end{tabular}% % <--- Chiude il resizebox
+}
+\end{table}
 
+\subsection{Valutazione dell'errore di misura}
+Come anticipato in precedenza, il modulo di Coulomb è descritto come:
+\begin{equation*}
+    \mu = 2 \pi^2 \cdot A \cdot B
+\end{equation*}
+
+L'errore relativo al termine A non varierà da misura a misura, e sarà pari a:
+\begin{equation*}
+    \frac{\Delta A}{A} = \frac{\Delta L}{L} + 4 \frac{\Delta D_f}{D_f}
+\end{equation*}
+
+e quello relativo a B:
+\begin{equation*}
+    \frac{\Delta B}{B} = \frac{\Delta M_i}{M_i} + \frac{\Delta ((D_e / 2)^2 + (D_i / 2)^2)_i}{((D_e / 2)^2 + (D_i / 2)^2)_i} + \frac{\Delta (T_i^2 - T_{0,i}^2)}{T_i^2 - T_{0,i}^2}
+\end{equation*}
+
+Dove:
+\begin{equation*}
+        \Delta ((D_e / 2)^2 + (D_i / 2)^2)_i = \frac{1}{2} (D_e \Delta D_e + D_i \Delta D_i)_i \quad \text{e} \quad \Delta (T_i^2 - T_{0,i}^2) = 2 (T_i \Delta T_i + T_{0,i} \Delta T_{0,i})
+\end{equation*}
+
+Utilizzando le diverse misurazioni posso ottenere la miglior stima del modulo di Coulomb.
+Ricavando la derivazione standard sulle $B_i$ nell'ipotesi di errori di risoluzione $\sigma_{B_i} = \Delta B_i / \sqrt{3}$:
+\begin{equation*}
+    B = \frac{\sum_{i=1}^{n} \frac{B_i}{\sigma_{B_i}^2}}{\sum_{i=1}^{n} \frac{1}{\sigma_{B_i}^2}} \quad \text{e} \quad \sigma_B^2 = \frac{1}{\sum_{i=1}^{n} \frac{1}{\sigma_{B_i}^2}}
+\end{equation*}
+
+Visto che la misura è dominata adgli errori sulla parte A, passo da deviazioni standard ad errori massimi sulla parte B usando $\Delta B = 3 \sigma_b$.
+Quindi alla fine il modulo di Coulomb è dato da $\mu = A \cdot B$ e l'errore sul modulo di Coulomb è dato da:
+\begin{equation*}
+    \Delta \mu = \mu \left( \frac{\Delta A}{A} + \frac{\Delta B}{B} \right)
+\end{equation*}
+
+\subsection{Dati sperimentali}
+
+In questa sezione vengono riportati i dati sperimentali sui periodi di oscillazione.
+\begin{table}[H]
+\centering
+\vspace{2mm}
+
+% --- MINIPAGE DI SINISTRA (Massa 1, Massa 2, Massa 3) ---
+\begin{minipage}{0.48\textwidth}
+\centering
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{ccccccc}
+\toprule
+& \multicolumn{2}{c}{\textbf{Massa 1}} & \multicolumn{2}{c}{\textbf{Massa 2}} & \multicolumn{2}{c}{\textbf{Massa 3}} \\
+\cmidrule(lr){2-3} \cmidrule(lr){4-5} \cmidrule(lr){6-7}
+\textbf{N.} & \textbf{Vuoto [s]} & \textbf{Carico [s]} & \textbf{Vuoto [s]} & \textbf{Carico [s]} & \textbf{Vuoto [s]} & \textbf{Carico [s]} \\
+\midrule
+1  & 6.15 & 17.24 & 5.77 & 13.16 & 6.04 & 13.90 \\
+2  & 6.07 & 17.51 & 6.03 & 13.32 & 6.09 & 13.36 \\
+3  & 6.09 & 17.27 & 6.00 & 13.24 & 6.06 & 13.92 \\
+4  & 6.04 & 16.58 & 6.00 & 13.44 & 6.10 & 14.24 \\
+5  & 6.03 & 16.84 & 6.01 & 13.35 & 6.09 & 13.92 \\
+6  & 5.96 & 17.00 & 6.10 & 13.43 & 6.12 & 14.04 \\
+7  & 6.12 & 16.96 & 6.07 & 13.16 & 6.06 & 13.50 \\
+8  & 6.00 & 17.06 & 5.89 & 13.20 & 6.03 & 13.41 \\
+9  & 5.95 & 16.90 & 6.07 & 13.18 & 6.06 & 13.46 \\
+10 & 5.86 & 16.88 & 6.09 & 13.26 & 6.09 & 13.52 \\
+\bottomrule
+\end{tabular}%
+}
+\end{minipage}
+\hfill % Spazio orizzontale elastico per separare le due tabelle
+% --- MINIPAGE DI DESTRA (Massa 4, Massa 4 L2, Massa 4 L3) ---
+\begin{minipage}{0.48\textwidth}
+\centering
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{ccccccc}
+\toprule
+& \multicolumn{2}{c}{\textbf{Massa 4 ($L_1$)}} & \multicolumn{2}{c}{\textbf{Massa 4 ($L_2$)}} & \multicolumn{2}{c}{\textbf{Massa 4 ($L_3$)}} \\
+\cmidrule(lr){2-3} \cmidrule(lr){4-5} \cmidrule(lr){6-7}
+\textbf{N.} & \textbf{Vuoto [s]} & \textbf{Carico [s]} & \textbf{Vuoto [s]} & \textbf{Carico [s]} & \textbf{Vuoto [s]} & \textbf{Carico [s]} \\
+\midrule
+1  & 6.12 & 10.29 & 5.30 & 9.23 & 6.89 & 11.64 \\
+2  & 6.10 & 10.35 & 5.26 & 8.95 & 6.66 & 11.50 \\
+3  & 6.06 & 10.49 & 5.26 & 9.12 & 6.72 & 11.38 \\
+4  & 6.12 & 10.53 & 5.27 & 9.20 & 6.73 & 11.36 \\
+5  & 6.13 & 10.44 & 5.29 & 9.16 & 6.69 & 11.32 \\
+6  & 6.13 & 10.33 & 5.33 & 9.29 & 6.73 & 11.38 \\
+7  & 6.10 & 10.35 & 5.33 & 9.18 & 6.91 & 11.49 \\
+8  & 6.15 & 10.43 & 5.36 & 9.06 & 6.75 & 11.70 \\
+9  & 6.13 & 10.35 & 5.29 & 8.93 & 6.69 & 11.46 \\
+10 & 6.03 & 10.24 & 5.32 & 9.06 & 6.75 & 11.58 \\
+\bottomrule
+\caption{Misure dei tempi di oscillazione (espresse in secondi per 5 periodi) per le diverse configurazioni di massa e lunghezza del filo.}
+
+\end{tabular}%
+
+}
+\end{minipage}
+
+\end{table}
 
 
 
