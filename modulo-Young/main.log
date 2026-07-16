@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.25 (TeX Live 2023/Debian) (preloaded format=pdflatex 2026.2.25)  16 JUL 2026 15:50
+This is pdfTeX, Version 3.141592653-2.6-1.40.25 (TeX Live 2023/Debian) (preloaded format=pdflatex 2026.2.25)  16 JUL 2026 16:27
 entering extended mode
  restricted \write18 enabled.
  file:line:error style messages enabled.
@@ -313,12 +313,11 @@ File: umsa.fd 2013/01/14 v3.01 AMS symbols A
 LaTeX Font Info:    Trying to load font information for U+msb on input line 28.
  (/usr/share/texlive/texmf-dist/tex/latex/amsfonts/umsb.fd
 File: umsb.fd 2013/01/14 v3.01 AMS symbols B
-)
-No file main.toc.
+) (./main.toc)
 \tf@toc=\write3
 \openout3 = `main.toc'.
 
-[1
+ [1
 
 {/var/lib/texmf/fonts/map/pdftex/updmap/pdftex.map}]
 <../Immagini/Sforzo_taglio.png, id=9, 544.0325pt x 178.6675pt>
@@ -343,27 +342,13 @@ File: ../Immagini/Leva_ottica.png Graphic file (type png)
 <use ../Immagini/Leva_ottica.png>
 Package pdftex.def Info: ../Immagini/Leva_ottica.png  used on input line 156.
 (pdftex.def)             Requested size: 116.87216pt x 170.71652pt.
- [4 <../Immagini/Leva_ottica.png>] [5]
-
-LaTeX Warning: Reference `tab:misure_allungamento' on page 6 undefined on input line 242.
-
-[6]
-
-LaTeX Warning: Reference `tab:sintesi_statistica_B' on page 7 undefined on input line 281.
-
-[7]
-
-LaTeX Warning: Reference `fig:grafico_hooke' on page 8 undefined on input line 334.
-
+ [4 <../Immagini/Leva_ottica.png>] [5] [6] [7]
 <../Grafici/Hooke.png, id=44, 455.45157pt x 255.95625pt>
 File: ../Grafici/Hooke.png Graphic file (type png)
 <use ../Grafici/Hooke.png>
 Package pdftex.def Info: ../Grafici/Hooke.png  used on input line 338.
 (pdftex.def)             Requested size: 386.96027pt x 217.4701pt.
-[8 <../Grafici/Hooke.png>]
-
-LaTeX Warning: Reference `fig:grafico_statistico_B' on page 9 undefined on input line 345.
-
+ [8 <../Grafici/Hooke.png>]
 <../Grafici/Compatibilità.png, id=49, 455.45157pt x 255.95625pt>
 File: ../Grafici/Compatibilità.png Graphic file (type png)
 <use ../Grafici/Compatibilità.png>
@@ -374,34 +359,25 @@ File: ../Immagini/setup-coulomb.png Graphic file (type png)
 <use ../Immagini/setup-coulomb.png>
 Package pdftex.def Info: ../Immagini/setup-coulomb.png  used on input line 376.
 (pdftex.def)             Requested size: 147.50383pt x 170.71652pt.
-[9 <../Grafici/Compatibilità.png> <../Immagini/setup-coulomb.png>] [10]
-/home/eddi/Desktop/Lab-Meccanica/modulo-Young/modulo-Young/main.tex:523: You can't use `\hrule' here except with leaders.
-\caption@hrule ->\hrule 
-                        \@height \z@ 
-l.523 }
-       
-To put a horizontal rule in an hbox or an alignment,
-you should use \leaders or \hrulefill (see The TeXbook).
+ [9 <../Grafici/Compatibilità.png> <../Immagini/setup-coulomb.png>] [10] [11] [12] [13] (./main.aux)
+ ***********
+LaTeX2e <2023-11-01> patch level 1
+L3 programming layer <2024-01-22>
+ ***********
+ ) 
+Here is how much of TeX's memory you used:
+ 7454 strings out of 474222
+ 119279 string characters out of 5748733
+ 1952975 words of memory out of 5000000
+ 29611 multiletter control sequences out of 15000+600000
+ 572085 words of font info for 87 fonts, out of 8000000 for 9000
+ 1141 hyphenation exceptions out of 8191
+ 79i,13n,93p,688b,449s stack positions out of 10000i,1000n,20000p,200000b,200000s
+</usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmbsy10.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmbx12.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmex10.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi12.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi6.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi8.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmr12.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmr17.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmr6.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmr8.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy10.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy8.pfb></usr/share/texmf/fonts/type1/public/cm-super/sfrm1200.pfb>
+Output written on main.pdf (13 pages, 2346373 bytes).
+PDF statistics:
+ 126 PDF objects out of 1000 (max. 8388607)
+ 72 compressed objects within 1 object stream
+ 0 named destinations out of 1000 (max. 500000)
+ 31 words of extra memory for PDF output out of 10000 (max. 10000000)
 
-/home/eddi/Desktop/Lab-Meccanica/modulo-Young/modulo-Young/main.tex:523: Missing number, treated as zero.
-<to be read again> 
-                   \vskip 
-l.523 }
-       
-A number should have been here; I inserted `0'.
-(If you can't figure out why I needed to see a number,
-look up `weird error' in the index to The TeXbook.)
-
-/home/eddi/Desktop/Lab-Meccanica/modulo-Young/modulo-Young/main.tex:523: Illegal unit of measure (pt inserted).
-<to be read again> 
-                   \vskip 
-l.523 }
-       
-Dimensions can be in units of em, ex, in, pt, pc,
-cm, mm, dd, cc, nd, nc, bp, or sp; but yours is a new one!
-I'll assume that you meant to say pt, for printer's points.
-To recover gracefully from this error, it's best to
-delete the erroneous units; e.g., type `2' to delete
-two letters. (See Chapter 27 of The TeXbook.)
-
-/home/eddi/Desktop/Lab-Meccanica/modulo-Young/modulo-Young/main.tex:523: Missing \endgroup inse

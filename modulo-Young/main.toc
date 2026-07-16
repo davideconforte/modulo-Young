@@ -1,0 +1,19 @@
+\babel@toc {italian}{}\relax 
+\contentsline {section}{\numberline {1}Cenni Teorici}{2}{}%
+\contentsline {subsection}{\numberline {1.1}Deformazioni elastiche e modulo di Young}{2}{}%
+\contentsline {subsection}{\numberline {1.2}Sollecitazioni di Taglio e Modulo di rigidità}{2}{}%
+\contentsline {subsection}{\numberline {1.3}Torsione e Modulo di Coulomb}{3}{}%
+\contentsline {section}{\numberline {2}Misura del modulo di Young}{4}{}%
+\contentsline {subsection}{\numberline {2.1}Setup sperimentale}{4}{}%
+\contentsline {subsection}{\numberline {2.2}Misure preliminari e metodo di calcolo}{4}{}%
+\contentsline {subsection}{\numberline {2.3}Valutazione dell'errore di misura}{4}{}%
+\contentsline {subsection}{\numberline {2.4}Dati sperimentali e misure di allungamento}{6}{}%
+\contentsline {subsection}{\numberline {2.5}Analisi dati}{6}{}%
+\contentsline {subsection}{\numberline {2.6}Analisi grafica dei risultati}{8}{}%
+\contentsline {section}{\numberline {3}Misura del modulo di Coulomb}{9}{}%
+\contentsline {subsection}{\numberline {3.1}Setup Sperimentale}{9}{}%
+\contentsline {subsection}{\numberline {3.2}Misure preliminari}{10}{}%
+\contentsline {subsection}{\numberline {3.3}Valutazione dell'errore di misura}{10}{}%
+\contentsline {subsection}{\numberline {3.4}Dati sperimentali}{11}{}%
+\contentsline {subsection}{\numberline {3.5}Analisi dati}{11}{}%
+\contentsline {subsection}{\numberline {3.6}Analisi grafica dei dati}{13}{}%

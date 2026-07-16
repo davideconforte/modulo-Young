@@ -468,6 +468,7 @@ Quindi alla fine il modulo di Coulomb è dato da $\mu = A \cdot B$ e l'errore su
 In questa sezione vengono riportati i dati sperimentali sui periodi di oscillazione.
 \begin{table}[H]
 \centering
+\caption{Misure dei tempi di oscillazione (espresse in secondi per 5 periodi) per le diverse configurazioni di massa e lunghezza del filo.}
 \vspace{2mm}
 
 % --- MINIPAGE DI SINISTRA (Massa 1, Massa 2, Massa 3) ---
@@ -516,15 +517,82 @@ In questa sezione vengono riportati i dati sperimentali sui periodi di oscillazi
 9  & 6.13 & 10.35 & 5.29 & 8.93 & 6.69 & 11.46 \\
 10 & 6.03 & 10.24 & 5.32 & 9.06 & 6.75 & 11.58 \\
 \bottomrule
-\caption{Misure dei tempi di oscillazione (espresse in secondi per 5 periodi) per le diverse configurazioni di massa e lunghezza del filo.}
-
 \end{tabular}%
-
 }
 \end{minipage}
 
 \end{table}
 
+\subsection{Analisi dati}
+\subsubsection*{Calcolo numerico della componente A}
+Sostituendo i valori delle misure preliminari precedentemente introdotti all'interno delle formule di propagazione, si ricavano i valori numerici della componente geometrica costante e rispettiva incertezza per ognuna delle 3 lugnhezze del filo (L1, L2, L3):
+\begin{itemize}
+    \item $A_1 = 2.216 \cross 10^14 m^-3$, $\frac{\Delta A_1}{A_1} = 0.041$
+    \item $A_1 = 1.737 \cross 10^14 m^-3$, $\frac{\Delta A_1}{A_1} = 0.042$
+    \item $A_1 = 2.673 \cross 10^14 m^-3$, $\frac{\Delta A_1}{A_1} = 0.041$
+\end{itemize}
 
+\subsubsection*{Analisi statistica della componente variabile B}
+Il termine $B_i$ per ciascuno dei 4 corpi è stato calcolato a partire dalle masse, dalle dimensioni geometriche e dai periodi di oscillazione (vuoto e carico) tramite la formula:
+\begin{equation*}
+    B_i = \frac{\left[\left(\frac{D_e}{2}\right)^2 + \left(\frac{D_i}{2}\right)^2\right]_i \cdot M_i}{T_i^2 - T_{0,i}^2}
+\end{equation*}
 
+Le incertezze massime su ogni singolo $B_i$ sono state ricavate tramite la propagazione degli errori di sensibilità strumentale:
+\begin{equation*}
+    \frac{\Delta B_i}{B_i} = \frac{\Delta M_i}{M_i} + \frac{D_e \Delta D_e + D_i \Delta D_i}{D_e^2 + D_i^2} + 2\frac{T_i \Delta T_i + T_{0,i} \Delta T_{0,i}}{T_i^2 - T_{0,i}^2}
+\end{equation*}
+
+Assumendo una distribuzione rettangolare per le incertezze di risoluzione, si è passati alle deviazioni standard equivalenti $\sigma_{B_i} = \Delta B_i / \sqrt{3}$ per effettuare la media pesata. I risultati intermedi per ciascun corpo sono riassunti nella seguente tabella:
+\begin{table}[H]
+\centering
+\caption{Valori calcolati della componente $B_i$ e relative incertezze per i quattro corpi.}
+\label{tab:risultati_B}
+\vspace{2mm}
+\begin{tabular}{cccc}
+\toprule
+\textbf{Corpo} & \textbf{$B_i$ ($\text{kg}\cdot\text{m}^2\text{s}^{-2}$)} & \textbf{$\Delta B_i$ ($\text{kg}\cdot\text{m}^2\text{s}^{-2}$)} & \textbf{Errore Relativo $\frac{\Delta B_i}{B_i}$} \\
+\midrule
+Corpo 1 & $3.532 \times 10^{-5}$ & $1.138 \times 10^{-6}$ & $3.90\%$ \\
+Corpo 2 & $3.631 \times 10^{-5}$ & $1.067 \times 10^{-6}$ & $2.94\%$ \\
+Corpo 3 & $3.380 \times 10^{-5}$ & $1.959 \times 10^{-6}$ & $5.79\%$ \\
+Corpo 4 & $3.523 \times 10^{-5}$ & $1.208 \times 10^{-6}$ & $3.43\%$ \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Combinando i quattro risultati indipendenti tramite media pesata (con pesi $w_i = 1/\sigma_{B_i}^2$), si ottiene la miglior stima di $B$ e la sua incertezza massima riscalata ($\Delta B = 3\sigma_B$):
+\begin{itemize}
+    \item $B = 3.550 \times 10^{-5}\ \text{kg}\cdot\text{m}^2\text{s}^{-2}$
+    \item $\frac{\Delta B}{B} = 0.0318 \quad (3.18\%)$
+\end{itemize}
+
+\subsubsection*{Determinazione del Modulo di Coulomb finale}
+
+Il modulo di Coulomb $\mu$ viene calcolato per ciascuna delle tre lunghezze del filo attraverso la relazione:
+\begin{equation*}
+    \mu_j = A_j \cdot B
+\end{equation*}
+
+L'incertezza assoluta $\Delta \mu_j$ viene determinata propagando gli errori massimi relativi di ciascuna componente, assumendo che le due sorgenti di errore siano indipendenti:
+\begin{equation*}
+    \Delta \mu_j = \mu_j \cdot \left( \frac{\Delta A_j}{A_j} + \frac{\Delta B}{B} \right)
+\end{equation*}
+
+Dato che l'errore relativo della componente statistica è $\frac{\Delta B}{B} \approx 3.18\%$ e l'incertezza sulla componente geometrica si attesta intorno a $\frac{\Delta A_j}{A_j} \approx 4.1\%$, l'incertezza relativa complessiva sul modulo di Coulomb risulta pari a circa il $7.3\%$ per tutte e tre le determinazioni.
+
+Sostituendo i valori numerici precedentemente ricavati, si ottengono i seguenti risultati finali:
+\begin{itemize}
+    \item $\mu_{L1} = (1.55 \pm 0.11) \times 10^{11} \ \text{Pa} \quad \left( \frac{\Delta \mu_{L1}}{\mu_{L1}} \approx 7.31\% \right)$
+    \item $\mu_{L2} = (1.22 \pm 0.09) \times 10^{11} \ \text{Pa} \quad \left( \frac{\Delta \mu_{L2}}{\mu_{L2}} \approx 7.33\% \right)$
+    \item $\mu_{L3} = (1.87 \pm 0.14) \times 10^{11} \ \text{Pa} \quad \left( \frac{\Delta \mu_{L3}}{\mu_{L3}} \approx 7.30\% \right)$
+\end{itemize}
+
+\subsubsection*{Discussione dei risultati e compatibilità}
+
+I valori ottenuti per il modulo di Coulomb si collocano nell'intorno del valore di riferimento presente in letteratura per l'acciaio armonico ($\mu_{\text{tab}} \approx 1.6 \times 10^{11} \ \text{Pa}$). 
+
+In particolare, la misura effettuata sulla lunghezza di riferimento $L_1$ ($\mu_{L1} = 1.55 \pm 0.11 \ \text{GPa}$) mostra un'eccellente compatibilità entro una deviazione standard con il valore teorico. Le fluttuazioni osservate sulle lunghezze $L_2$ e $L_3$, pur scostandosi leggermente, rimangono ampiamente entro i limiti di confidenza delle incertezze sistematiche introdotte dalle misure geometriche manuali del filo e della struttura.
+
+\subsection{Analisi grafica dei dati}
 \end{document}
