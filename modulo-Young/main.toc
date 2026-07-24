@@ -16,4 +16,7 @@
 \contentsline {subsection}{\numberline {3.3}Valutazione dell'errore di misura}{10}{}%
 \contentsline {subsection}{\numberline {3.4}Dati sperimentali}{11}{}%
 \contentsline {subsection}{\numberline {3.5}Analisi dati}{11}{}%
-\contentsline {subsection}{\numberline {3.6}Analisi grafica dei dati}{13}{}%
+\contentsline {subsection}{\numberline {3.6}Analisi grafica dei risultati}{13}{}%
+\contentsline {paragraph}{Grafico 1: $(T_i^2 - T_{0,i}^2)$ vs $I_i$}{13}{}%
+\contentsline {paragraph}{Grafico 2: $B_i$ vs $I_i$}{13}{}%
+\contentsline {section}{\numberline {4}Conclusioni}{15}{}%

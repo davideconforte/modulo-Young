@@ -527,9 +527,9 @@ In questa sezione vengono riportati i dati sperimentali sui periodi di oscillazi
 \subsubsection*{Calcolo numerico della componente A}
 Sostituendo i valori delle misure preliminari precedentemente introdotti all'interno delle formule di propagazione, si ricavano i valori numerici della componente geometrica costante e rispettiva incertezza per ognuna delle 3 lugnhezze del filo (L1, L2, L3):
 \begin{itemize}
-    \item $A_1 = 2.216 \cross 10^14 m^-3$, $\frac{\Delta A_1}{A_1} = 0.041$
-    \item $A_1 = 1.737 \cross 10^14 m^-3$, $\frac{\Delta A_1}{A_1} = 0.042$
-    \item $A_1 = 2.673 \cross 10^14 m^-3$, $\frac{\Delta A_1}{A_1} = 0.041$
+    \item $A_1 = 2.216 \cross 10^{14} m^{-3}$, $\frac{\Delta A}{A} = 0.041$
+    \item $A_2 = 1.737 \cross 10^{14} m^{-3}$, $\frac{\Delta A}{A} = 0.041$
+    \item $A_3 = 2.673 \cross 10^{14} m^{-3}$, $\frac{\Delta A}{A} = 0.041$
 \end{itemize}
 
 \subsubsection*{Analisi statistica della componente variabile B}
@@ -583,16 +583,60 @@ Dato che l'errore relativo della componente statistica è $\frac{\Delta B}{B} \a
 
 Sostituendo i valori numerici precedentemente ricavati, si ottengono i seguenti risultati finali:
 \begin{itemize}
-    \item $\mu_{L1} = (1.55 \pm 0.11) \times 10^{11} \ \text{Pa} \quad \left( \frac{\Delta \mu_{L1}}{\mu_{L1}} \approx 7.31\% \right)$
-    \item $\mu_{L2} = (1.22 \pm 0.09) \times 10^{11} \ \text{Pa} \quad \left( \frac{\Delta \mu_{L2}}{\mu_{L2}} \approx 7.33\% \right)$
-    \item $\mu_{L3} = (1.87 \pm 0.14) \times 10^{11} \ \text{Pa} \quad \left( \frac{\Delta \mu_{L3}}{\mu_{L3}} \approx 7.30\% \right)$
+    \item $\mu_{L1} = (1.55 \pm 0.11) \times 10^{11} \ \text{Pa} \quad \left( \frac{\Delta \mu_{L1}}{\mu_{L1}} \approx 7.3\% \right)$
+    \item $\mu_{L2} = (1.22 \pm 0.09) \times 10^{11} \ \text{Pa} \quad \left( \frac{\Delta \mu_{L2}}{\mu_{L2}} \approx 7.3\% \right)$
+    \item $\mu_{L3} = (1.87 \pm 0.14) \times 10^{11} \ \text{Pa} \quad \left( \frac{\Delta \mu_{L3}}{\mu_{L3}} \approx 7.3\% \right)$
 \end{itemize}
 
 \subsubsection*{Discussione dei risultati e compatibilità}
 
 I valori ottenuti per il modulo di Coulomb si collocano nell'intorno del valore di riferimento presente in letteratura per l'acciaio armonico ($\mu_{\text{tab}} \approx 1.6 \times 10^{11} \ \text{Pa}$). 
 
-In particolare, la misura effettuata sulla lunghezza di riferimento $L_1$ ($\mu_{L1} = 1.55 \pm 0.11 \ \text{GPa}$) mostra un'eccellente compatibilità entro una deviazione standard con il valore teorico. Le fluttuazioni osservate sulle lunghezze $L_2$ e $L_3$, pur scostandosi leggermente, rimangono ampiamente entro i limiti di confidenza delle incertezze sistematiche introdotte dalle misure geometriche manuali del filo e della struttura.
+In particolare, la misura effettuata sulla lunghezza di riferimento $L_1$ ($\mu_{L1} = 1.55 \pm 0.11 \ \text{GPa}$) mostra un'eccellente compatibilità entro una deviazione standard con il valore teorico.
+\subsection{Analisi grafica dei risultati}
 
-\subsection{Analisi grafica dei dati}
+Per verificare la linearità della risposta del sistema e la compatibilità dei dati con il modello teorico del pendolo di torsione, sono stati analizzati due distinti andamenti grafici basati sui parametri geometrici del filo $A = \frac{L}{(D_f/2)^4}$ e sulla quantità $B_i$:
+
+\begin{equation*}
+B_i = \frac{(D_e/2)^2 + (D_i/2)^2}{T_i^2 - T_{0,i}^2} M_i = \frac{2 I_i}{T_i^2 - T_{0,i}^2}
+\end{equation*}
+
+Da cui la relazione fondamentale per il modulo di Coulomb $\mu$:
+
+\begin{equation*}
+\mu = 4\pi^2 A \cdot B_i = 4\pi^2 A \left( \frac{2 I_i}{T_i^2 - T_{0,i}^2} \right) \implies T_i^2 - T_{0,i}^2 = \left( \frac{8\pi^2 A}{\mu} \right) I_i
+\end{equation*}
+
+\paragraph{Grafico 1: $(T_i^2 - T_{0,i}^2)$ vs $I_i$}
+Nel primo grafico (Figura~\ref{fig:grafico_lineare}) ci si attende un andamento lineare passante per l'origine. Poiché la quantità tra parentesi $\left(\frac{8\pi^2 A}{\mu}\right)$ è costante, la differenza dei quadrati dei periodi varia in modo direttamente proporzionale al momento d'inerzia $I_i$ secondo l'equazione di una retta $y = m \cdot x$.
+
+\paragraph{Grafico 2: $B_i$ vs $I_i$}
+Sostituendo l'espressione di $(T_i^2 - T_{0,i}^2)$ direttamente nella formula di $B_i$, si ottiene l'andamento matematico per il secondo grafico (Figura~\ref{fig:grafico_costante}):
+
+\begin{equation*}
+B_i = \frac{2 I_i}{\left( \frac{8\pi^2 A}{\mu} \right) I_i} = \frac{\mu}{4\pi^2 A} = \text{costante}
+\end{equation*}
+
+Semplificandosi il termine $I_i$ a numeratore e denominatore, ci si attende un andamento costante retta orizzontale $y = c$.
+
+\begin{figure}[htbp]
+    \centering
+    \includegraphics[width=0.8\textwidth]{../Grafici/PeriodovsI.png}
+    \caption{Andamento di $(T_i^2 - T_{0,i}^2)$ in funzione del momento d'inerzia $I_i$.}
+    \label{fig:grafico_lineare}
+\end{figure}
+
+\begin{figure}[htbp]
+    \centering
+    \includegraphics[width=0.8\textwidth]{../Grafici/BvsI.png}
+    \caption{Andamento di $B_i$ in funzione del momento d'inerzia $I_i$.}
+    \label{fig:grafico_costante}
+\end{figure}
+\section{Conclusioni}
+
+L'esperienza condotta ha permesso la caratterizzazione elastica del materiale tramite la determinazione dei moduli di Young ($E$) e di Coulomb ($\mu$).
+
+Per la misura del modulo di Young, l'elaborazione dei dati ha fornito un valore finale pari a $E = (213 \pm 5) \ \text{GPa}$. L'analisi grafica ha confermato la validità della legge di Hooke, con una marcata linearità dell'allungamento in funzione della massa applicata e una forte riduzione dell'incertezza statistica sulla componente variabile ottenuta tramite media pesata.
+
+Per quanto riguarda il modulo di Coulomb, la determinazione condotta sulla lunghezza di riferimento $L_1$ ha restituito un valore di $\mu = (1.55 \pm 0.11) \times 10^{11} \ \text{Pa}$. Tale risultato mostra un'eccellente compatibilità entro le incertezze sperimentali con il valore di riferimento riportato in letteratura per l'acciaio armonico ($\mu_{\text{tab}} \approx 1.6 \times 10^{11} \ \text{Pa}$). L'analisi grafica sul pendolo di torsione ha inoltre verificato la proporzionalità diretta tra la variazione del quadrato dei periodi e il momento d'inerzia aggiunto, nonché la costanza del fattore $B_i$ al variare del corpo di prova.
 \end{document}
